@@ -43,7 +43,6 @@ double morePrecision(int n, int precision, int tempSol) {
     return ans;
  
 }
-
 int main() {
     int n;
     cout <<" Enter the number " << endl;
