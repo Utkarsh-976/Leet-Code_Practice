@@ -12,7 +12,6 @@ public:
             
             return 0;
         }
-
         ans = (ans * 10) + digit;
 
         x = x / 10;
